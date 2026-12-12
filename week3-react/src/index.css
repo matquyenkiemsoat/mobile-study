@@ -19,6 +19,22 @@ article {
   padding: 1rem;
 }
 
+article img {
+  max-width: 96px;
+  height: auto;
+  border-radius: 6px;
+}
+
+label {
+  display: block;
+  margin-bottom: 1rem;
+}
+
+input {
+  margin-left: 0.5rem;
+  padding: 0.4rem;
+}
+
 button:disabled {
   opacity: 0.5;
   cursor: not-allowed;
