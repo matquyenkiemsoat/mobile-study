@@ -1,0 +1,25 @@
+body {
+  font-family: system-ui, sans-serif;
+  margin: 2rem;
+}
+
+main {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+main > section {
+  display: grid;
+  gap: 1rem;
+}
+
+article {
+  border: 1px solid #888;
+  border-radius: 8px;
+  padding: 1rem;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
