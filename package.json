@@ -7,9 +7,13 @@
     "test": "echo \"Error: no test specified\" && exit 1",
     "start": "node index.js",
     "check": "node pricing.js && node catalog-cart.js",
-    "fetch": "node fetch-products.js"
+    "fetch": "node fetch-products.js",
+    "typecheck": "tsc --noEmit -p week3-ts"
   },
   "keywords": [],
   "author": "",
-  "license": "ISC"
+  "license": "ISC",
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
 }
